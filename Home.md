@@ -10,4 +10,4 @@ The project runs using Python 3.5.2, and depends on the Cocos2D library (version
 
 ## Contact
 
-Contact me at merlockneo@gmail.com to discuss this project.
+Contact me at ChrisPBall1@gmail.com to discuss this project.
